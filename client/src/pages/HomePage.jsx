@@ -188,7 +188,7 @@ export function HomePage() {
                 </ul>
 
                 <div className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-sky-600 transition-colors group-hover:text-sky-500 dark:text-sky-400">
-                  Preview module
+                  {module.phase === 'Live' ? 'Open visualizer' : 'Preview module'}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </div>
               </Link>
@@ -401,18 +401,18 @@ export function HomePage() {
           <div className="pointer-events-none absolute -top-20 left-1/2 h-64 w-[520px] -translate-x-1/2 rounded-full bg-sky-500/20 blur-3xl" />
           <div className="relative mx-auto max-w-2xl">
             <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Ready for Phase 3: the Sorting Visualizer?
+              Ready for Phase 4: the Searching Visualizer?
             </h2>
             <p className="mt-4 text-base text-slate-300">
-              Navigation, dark/light theming, responsive layouts, and the interactive preview are in
-              place. Jump ahead to see what&apos;s planned next.
+              Explore all 6 live sorting algorithms now, complete with frame scrubbing, speed
+              controls, custom arrays, and synchronized pseudocode.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <Link
                 to="/sorting"
                 className="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-sky-400"
               >
-                Preview Sorting Module
+                Open Sorting Visualizer
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <a

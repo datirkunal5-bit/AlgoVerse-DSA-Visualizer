@@ -68,8 +68,8 @@ export function Footer() {
               Build Status
             </h3>
             <p className="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-              Currently on <span className="font-semibold text-emerald-600 dark:text-emerald-400">Phase 2</span> of 10:
-              landing page, navigation shell, and theme system.
+              Currently on <span className="font-semibold text-emerald-600 dark:text-emerald-400">Phase 3</span> of 10:
+              interactive sorting visualizer with 6 algorithms and live pseudocode.
             </p>
             <Link
               to="/#roadmap"
@@ -82,7 +82,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-200 pt-6 text-xs text-slate-500 sm:flex-row dark:border-slate-800/80 dark:text-slate-400">
           <p>© {new Date().getFullYear()} AlgoVerse. Built with React, Vite, Tailwind CSS &amp; Framer Motion.</p>
-          <p className="font-mono">Phase 2 · v0.2.0</p>
+          <p className="font-mono">Phase 3 · v0.3.0</p>
         </div>
       </div>
     </footer>

@@ -4,7 +4,7 @@ export const VISUALIZER_LINKS = [
   {
     to: '/sorting',
     label: 'Sorting',
-    phase: 'Phase 3',
+    phase: 'Live',
     description: 'Bubble, Selection, Insertion, Merge, Quick, and Heap sort.',
     icon: 'BarChart3',
   },
@@ -59,7 +59,7 @@ export const FEATURE_MODULES = [
   {
     to: '/sorting',
     title: 'Sorting Visualizer',
-    phase: 'Phase 3',
+    phase: 'Live',
     icon: 'BarChart3',
     accent: 'sky',
     summary:
@@ -154,8 +154,8 @@ export const COMPLEXITY_SNAPSHOT = [
 export const ROADMAP_PHASES = [
   { phase: 1, title: 'Project setup', status: 'done' },
   { phase: 2, title: 'Landing page and navigation', status: 'done' },
-  { phase: 3, title: 'Sorting visualizer', status: 'next' },
-  { phase: 4, title: 'Searching visualizer', status: 'planned' },
+  { phase: 3, title: 'Sorting visualizer', status: 'done' },
+  { phase: 4, title: 'Searching visualizer', status: 'next' },
   { phase: 5, title: 'Data structure and graph visualizers', status: 'planned' },
   { phase: 6, title: 'Backend and database', status: 'planned' },
   { phase: 7, title: 'Authentication', status: 'planned' },

@@ -6,6 +6,7 @@ import { MODULE_PREVIEW_CONFIG } from './data/content'
 import { HomePage } from './pages/HomePage'
 import { ModulePreviewPage } from './pages/ModulePreviewPage'
 import { NotFoundPage } from './pages/NotFoundPage'
+import { SortingVisualizerPage } from './pages/SortingVisualizerPage'
 
 function App() {
   return (
@@ -15,10 +16,7 @@ function App() {
           <Layout>
             <Routes>
               <Route path="/" element={<HomePage />} />
-              <Route
-                path="/sorting"
-                element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.sorting} />}
-              />
+              <Route path="/sorting" element={<SortingVisualizerPage />} />
               <Route
                 path="/searching"
                 element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.searching} />}
