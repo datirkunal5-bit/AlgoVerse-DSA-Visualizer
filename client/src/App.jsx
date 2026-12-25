@@ -1,11 +1,54 @@
+import { MotionConfig } from 'framer-motion'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { Layout } from './components/Layout'
+import { ThemeProvider } from './context/ThemeProvider'
+import { MODULE_PREVIEW_CONFIG } from './data/content'
+import { HomePage } from './pages/HomePage'
+import { ModulePreviewPage } from './pages/ModulePreviewPage'
+import { NotFoundPage } from './pages/NotFoundPage'
+
 function App() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-slate-950 px-6 text-center text-slate-100">
-      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">AlgoVerse</h1>
-      <p className="mt-4 max-w-md text-slate-300">
-        DSA Visualizer &amp; Learning Platform
-      </p>
-    </main>
+    <ThemeProvider>
+      <MotionConfig reducedMotion="user">
+        <BrowserRouter>
+          <Layout>
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route
+                path="/sorting"
+                element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.sorting} />}
+              />
+              <Route
+                path="/searching"
+                element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.searching} />}
+              />
+              <Route
+                path="/data-structures"
+                element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.dataStructures} />}
+              />
+              <Route
+                path="/graphs"
+                element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.graphs} />}
+              />
+              <Route
+                path="/lessons"
+                element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.lessons} />}
+              />
+              <Route
+                path="/practice"
+                element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.practice} />}
+              />
+              <Route
+                path="/dashboard"
+                element={<ModulePreviewPage config={MODULE_PREVIEW_CONFIG.dashboard} />}
+              />
+              <Route path="*" element={<NotFoundPage />} />
+            </Routes>
+          </Layout>
+        </BrowserRouter>
+      </MotionConfig>
+    </ThemeProvider>
   )
 }
 

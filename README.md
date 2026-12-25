@@ -3,7 +3,7 @@
 A full-stack web app for learning data structures and algorithms through
 step-by-step visualizations, lessons and a practice tracker.
 
-> **Status:** Phase 1 (project setup). The features below are planned, not yet built.
+> **Status:** Phase 2 (landing page and navigation). Visualizer modules, backend, and auth are planned for upcoming phases.
 
 ## Planned features
 
@@ -20,7 +20,7 @@ step-by-step visualizations, lessons and a practice tracker.
 | Layer | Technology | Added in |
 | --- | --- | --- |
 | Frontend | React, Vite, Tailwind CSS | Phase 1 |
-| UI | Lucide React, Framer Motion | Phase 2 |
+| UI | Lucide React, Framer Motion, React Router | Phase 2 |
 | Backend | Node.js, Express | Phase 6 |
 | Database | MongoDB Atlas, Mongoose | Phase 6 |
 | Auth | JWT, bcrypt | Phase 7 |
@@ -69,7 +69,7 @@ To be added as pages are built.
 ## Roadmap
 
 - [x] Phase 1: Project setup
-- [ ] Phase 2: Landing page and navigation
+- [x] Phase 2: Landing page and navigation
 - [ ] Phase 3: Sorting visualizer
 - [ ] Phase 4: Searching visualizer
 - [ ] Phase 5: Data structure and graph visualizers
