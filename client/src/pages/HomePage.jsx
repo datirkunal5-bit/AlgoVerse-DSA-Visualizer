@@ -401,18 +401,18 @@ export function HomePage() {
           <div className="pointer-events-none absolute -top-20 left-1/2 h-64 w-[520px] -translate-x-1/2 rounded-full bg-sky-500/20 blur-3xl" />
           <div className="relative mx-auto max-w-2xl">
             <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Ready for Phase 4: the Searching Visualizer?
+              Ready for Phase 5: Data Structures &amp; Graphs?
             </h2>
             <p className="mt-4 text-base text-slate-300">
-              Explore all 6 live sorting algorithms now, complete with frame scrubbing, speed
-              controls, custom arrays, and synchronized pseudocode.
+              Sorting (6 algorithms) and Searching (Linear &amp; Binary) are now live with live
+              telemetry, custom inputs, and head-to-head comparison.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <Link
-                to="/sorting"
+                to="/searching"
                 className="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-sky-400"
               >
-                Open Sorting Visualizer
+                Open Searching Visualizer
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <a

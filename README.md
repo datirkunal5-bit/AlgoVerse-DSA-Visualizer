@@ -3,7 +3,7 @@
 A full-stack web app for learning data structures and algorithms through
 step-by-step visualizations, lessons and a practice tracker.
 
-> **Status:** Phase 3 (sorting visualizer live). Searching, data structures, graphs, backend, and auth are planned for upcoming phases.
+> **Status:** Phase 4 (sorting and searching visualizers live). Data structures, graphs, backend, and auth are planned for upcoming phases.
 
 ## Planned features
 
@@ -71,7 +71,7 @@ To be added as pages are built.
 - [x] Phase 1: Project setup
 - [x] Phase 2: Landing page and navigation
 - [x] Phase 3: Sorting visualizer
-- [ ] Phase 4: Searching visualizer
+- [x] Phase 4: Searching visualizer
 - [ ] Phase 5: Data structure and graph visualizers
 - [ ] Phase 6: Backend and database
 - [ ] Phase 7: Authentication

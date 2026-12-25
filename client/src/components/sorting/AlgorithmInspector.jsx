@@ -143,19 +143,26 @@ export function AlgorithmInspector({ algorithm, activeLine }) {
         </dl>
 
         <div className="mt-4 flex flex-wrap items-center gap-2 text-xs">
-          <span
-            className={[
-              'rounded-full px-2.5 py-1 font-semibold',
-              algorithm.stable
-                ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300'
-                : 'bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300',
-            ].join(' ')}
-          >
-            {algorithm.stable ? 'Stable' : 'Unstable'}
-          </span>
+          {typeof algorithm.stable === 'boolean' && (
+            <span
+              className={[
+                'rounded-full px-2.5 py-1 font-semibold',
+                algorithm.stable
+                  ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300'
+                  : 'bg-rose-50 text-rose-700 dark:bg-rose-500/10 dark:text-rose-300',
+              ].join(' ')}
+            >
+              {algorithm.stable ? 'Stable' : 'Unstable'}
+            </span>
+          )}
           <span className="rounded-full bg-slate-100 px-2.5 py-1 font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
             {algorithm.inPlace ? 'In-Place' : 'Extra Memory'}
           </span>
+          {algorithm.requirement && (
+            <span className="rounded-full bg-sky-50 px-2.5 py-1 font-semibold text-sky-700 dark:bg-sky-500/10 dark:text-sky-300">
+              {algorithm.requirement}
+            </span>
+          )}
         </div>
       </div>
     </aside>

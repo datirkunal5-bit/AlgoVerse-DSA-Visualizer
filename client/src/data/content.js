@@ -11,7 +11,7 @@ export const VISUALIZER_LINKS = [
   {
     to: '/searching',
     label: 'Searching',
-    phase: 'Phase 4',
+    phase: 'Live',
     description: 'Linear and Binary search with step-by-step index tracking.',
     icon: 'Search',
   },
@@ -69,7 +69,7 @@ export const FEATURE_MODULES = [
   {
     to: '/searching',
     title: 'Searching Visualizer',
-    phase: 'Phase 4',
+    phase: 'Live',
     icon: 'Search',
     accent: 'indigo',
     summary:
@@ -155,8 +155,8 @@ export const ROADMAP_PHASES = [
   { phase: 1, title: 'Project setup', status: 'done' },
   { phase: 2, title: 'Landing page and navigation', status: 'done' },
   { phase: 3, title: 'Sorting visualizer', status: 'done' },
-  { phase: 4, title: 'Searching visualizer', status: 'next' },
-  { phase: 5, title: 'Data structure and graph visualizers', status: 'planned' },
+  { phase: 4, title: 'Searching visualizer', status: 'done' },
+  { phase: 5, title: 'Data structure and graph visualizers', status: 'next' },
   { phase: 6, title: 'Backend and database', status: 'planned' },
   { phase: 7, title: 'Authentication', status: 'planned' },
   { phase: 8, title: 'Learning modules, practice tracker and dashboard', status: 'planned' },
